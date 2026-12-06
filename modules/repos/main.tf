@@ -90,12 +90,13 @@ resource "github_repository_dependabot_security_updates" "this" {
 
 locals {
   ruleset_checks = {
-    # integration_id 0 = any source. CodeRabbit's check is bound to its app
-    # (347564), so nothing else can satisfy it with a matching status.
+    # integration_id 0 = any source. CodeRabbit is intentionally omitted from
+    # required status checks so rate limits never block merges; unresolved review
+    # threads still block via `required_review_thread_resolution`, and
+    # coderabbit-steward covers post-merge findings.
     for n, c in var.repos : n => concat(
       [for ctx in c.required_checks : { context = ctx, integration_id = 0 }],
       c.fleet_lint ? [{ context = "fleet-lint", integration_id = 0 }] : [],
-      c.coderabbit ? [{ context = "CodeRabbit", integration_id = 347564 }] : [],
     )
   }
 }
