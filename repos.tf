@@ -149,6 +149,17 @@ locals {
       coderabbit  = false
       topics      = ["mesh-llm", "github-actions", "ci", "cuda"]
     }
+    "mesh-dev-plugin" = {
+      description     = "Zero-GPU developer & test plugin for Mesh-LLM: programmable fake OpenAI models, supervision fault injection, and live observation/exchange inspection"
+      required_checks = ["check"] # job in .github/workflows/ci.yml
+      topics          = ["mesh-llm", "rust", "nix-flakes", "testing", "security"]
+    }
+    "layerstream-plugin" = {
+      description     = "Out-of-core GGUF layer-streaming inference engine and Mesh-LLM v3 plugin (zero-patch llama.cpp, CUDA/Vulkan/Metal, dense & sparse MoE)"
+      required_checks = ["check"] # job in .github/workflows/ci.yml
+      fleet_lint      = false     # no fleet-lint workflow yet
+      topics          = ["cuda", "edge-ai", "gguf", "jetson", "llama-cpp", "mesh-llm", "metal", "moe", "rust", "vulkan"]
+    }
     "hf-bench" = {
       description     = "Edge & local LLM quantization, KL-divergence evaluation, and hardware power/throughput benchmarking for Hugging Face"
       required_checks = ["check"] # job name in .github/workflows/ci.yaml
@@ -249,6 +260,11 @@ locals {
       description     = "Next-generation web interface and store inspector for Attic Nix binary cache"
       required_checks = ["check"] # job in .github/workflows/ci.yml
       topics          = ["svelte", "sveltekit", "attic", "nix", "nix-binary-cache", "nixos", "nix-flakes", "tailwind"]
+    }
+    "coderabbit-steward" = {
+      description     = "Budget tracker, scheduler, coverage map, and findings steward for CodeRabbit OSS"
+      required_checks = ["check"] # job in .github/workflows/ci.yml
+      topics          = ["coderabbit", "rust", "svelte", "sveltekit", "nix-flakes", "github-app"]
     }
   }
 
