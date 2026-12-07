@@ -160,6 +160,14 @@ locals {
       fleet_lint      = false     # no fleet-lint workflow yet
       topics          = ["cuda", "edge-ai", "gguf", "jetson", "llama-cpp", "mesh-llm", "metal", "moe", "rust", "vulkan"]
     }
+    "mesh-distill-plugin" = {
+      description     = "Idle-GPU MoA distillation engine, deterministic SQLite/jq verifier, Go/No-Go promotion gate, and Mesh-LLM v3 trainer plugin"
+      required_checks = ["check"] # job in .github/workflows/ci.yml
+      topics          = ["distillation", "dpo", "edge-ai", "gguf", "jetson", "lora", "mesh-llm", "mixture-of-agents", "nix-flakes", "rust"]
+      extra_labels = {
+        "python" = { color = "2b67c6", description = "Pull requests that update Python code" }
+      }
+    }
     "hf-bench" = {
       description     = "Edge & local LLM quantization, KL-divergence evaluation, and hardware power/throughput benchmarking for Hugging Face"
       required_checks = ["check"] # job name in .github/workflows/ci.yaml
@@ -265,14 +273,6 @@ locals {
       description     = "Budget tracker, scheduler, coverage map, and findings steward for CodeRabbit OSS"
       required_checks = ["check"] # job in .github/workflows/ci.yml
       topics          = ["coderabbit", "rust", "svelte", "sveltekit", "nix-flakes", "github-app"]
-    }
-    "mesh-distill-plugin" = {
-      description     = "Idle-GPU MoA distillation engine, deterministic SQLite/jq verifier, Go/No-Go promotion gate, and Mesh-LLM v3 trainer plugin"
-      required_checks = ["check"] # job in .github/workflows/ci.yml
-      topics          = ["distillation", "dpo", "edge-ai", "gguf", "jetson", "lora", "mesh-llm", "mixture-of-agents", "nix-flakes", "rust"]
-      extra_labels = {
-        "python" = { color = "2b67c6", description = "Pull requests that update Python code" }
-      }
     }
   }
 
