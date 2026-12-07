@@ -214,3 +214,29 @@ moved {
   from = module.user.github_issue_labels.this["nix-holds-fleet"]
   to   = module.user.github_issue_labels.this["nix-detour-fleet"]
 }
+
+# mesh-distill-plugin.
+moved {
+  from = module.org.github_repository.this["mesh-distill-plugin"]
+  to   = module.user.github_repository.this["mesh-distill-plugin"]
+}
+moved {
+  from = module.org.github_repository_vulnerability_alerts.this["mesh-distill-plugin"]
+  to   = module.user.github_repository_vulnerability_alerts.this["mesh-distill-plugin"]
+}
+moved {
+  from = module.org.github_repository_dependabot_security_updates.this["mesh-distill-plugin"]
+  to   = module.user.github_repository_dependabot_security_updates.this["mesh-distill-plugin"]
+}
+moved {
+  from = module.org.github_repository_ruleset.main["mesh-distill-plugin"]
+  to   = module.user.github_repository_ruleset.main["mesh-distill-plugin"]
+}
+moved {
+  from = module.org.github_actions_repository_permissions.this["mesh-distill-plugin"]
+  to   = module.user.github_actions_repository_permissions.this["mesh-distill-plugin"]
+}
+moved {
+  from = module.org.github_issue_labels.this["mesh-distill-plugin"]
+  to   = module.user.github_issue_labels.this["mesh-distill-plugin"]
+}
