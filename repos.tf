@@ -266,6 +266,14 @@ locals {
       required_checks = ["check"] # job in .github/workflows/ci.yml
       topics          = ["coderabbit", "rust", "svelte", "sveltekit", "nix-flakes", "github-app"]
     }
+    "mesh-distill-plugin" = {
+      description     = "Idle-GPU MoA distillation engine, deterministic SQLite/jq verifier, Go/No-Go promotion gate, and Mesh-LLM v3 trainer plugin"
+      required_checks = ["check"] # job in .github/workflows/ci.yml
+      topics          = ["distillation", "dpo", "edge-ai", "gguf", "jetson", "lora", "mesh-llm", "mixture-of-agents", "nix-flakes", "rust"]
+      extra_labels = {
+        "python" = { color = "2b67c6", description = "Pull requests that update Python code" }
+      }
+    }
   }
 
   org_repos = {
