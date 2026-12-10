@@ -141,6 +141,13 @@ locals {
       description = "Run Mesh-LLM crate checks and tests on GitHub's Windows and macOS runners for any fork commit, before opening an upstream PR."
       topics      = ["mesh-llm", "github-actions", "ci"]
     }
+    # A copy of Defelo/nixpkgs-review-gha, not a fork: GitHub keeps disabling
+    # Actions on forks. Upstream syncs are a manual rebase (admin bypass).
+    "nixpkgs-review-gha" = {
+      description = "Run nixpkgs-review in GitHub Actions (copy of Defelo/nixpkgs-review-gha)"
+      fleet_lint  = false # upstream's workflows only
+      topics      = ["nixpkgs", "nixpkgs-review", "github-actions"]
+    }
     # GPU tests of nixpkgs' mesh-llm on the Orin's self-hosted runner. Private:
     # a self-hosted runner must never take jobs from a public repo's PRs.
     "mesh-llm-gpu" = {
