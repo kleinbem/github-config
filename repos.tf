@@ -118,6 +118,10 @@ locals {
       description     = "Opinionated Omarchy desktop vendored and rewired for NixOS"
       required_checks = ["check"] # job name in .github/workflows/ci.yaml
       topics          = ["nixos", "nix-flakes", "nixos-modules", "home-manager", "hyprland", "quickshell", "omarchy"]
+      # update-packages.yaml labels its PRs with this.
+      extra_labels = {
+        "automated" = { color = "0e8a16", description = "Automated package update" }
+      }
     }
     # CodeRabbit's free plan covers public repos only, so its check isn't
     # required here or on mesh-llm-gpu.
