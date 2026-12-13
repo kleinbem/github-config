@@ -18,10 +18,11 @@ terraform {
 resource "github_repository" "this" {
   for_each = var.repos
 
-  name        = each.key
-  description = each.value.description
-  visibility  = each.value.visibility
-  archived    = each.value.archived
+  name         = each.key
+  description  = each.value.description
+  homepage_url = each.value.homepage_url
+  visibility   = each.value.visibility
+  archived     = each.value.archived
 
   has_issues   = each.value.has_issues
   has_wiki     = each.value.has_wiki
