@@ -33,6 +33,7 @@ locals {
     fleet_lint                  = true # require the shared fleet-lint job (kleinbem/actions/lint)
     coderabbit                  = true # require the CodeRabbit review (modules/repos)
     bypass_apps                 = []   # list of GitHub App installation IDs for ruleset bypass (e.g. lockfile-autopilot)
+    homepage_url                = ""   # optional repo About website / blog / Space link
     topics                      = []   # per-repo overrides via repo_overrides
     extra_labels                = {}   # per-repo labels on top of standard_labels (see nix-packages)
   }
@@ -45,7 +46,10 @@ locals {
         "allow-destroy" = { color = "b60205", description = "Lets the plan/apply gate pass a plan that deletes something" }
       }
     }
-    "kleinbem" = { description = "It's me!" }
+    "kleinbem" = {
+      description  = "It's me!"
+      homepage_url = "https://www.kleinbem.dev"
+    }
     # openwrt meta-workspace repos (mirrors the nix meta-workspace layout).
     # Public: secret values (SSID, passphrase, lease MACs) live in kleinbem-secrets.
     "openwrt" = {
@@ -132,9 +136,10 @@ locals {
       required_checks = ["check"] # job in check-encrypted.yaml
     }
     "kleinbem-site" = {
-      description     = "kleinbem.dev — personal site (Astro + Svelte + Tailwind)"
+      description     = "kleinbem.dev — personal engineering site, blog & remote MCP server (Svelte 5 + SvelteKit + Cloudflare Workers)"
+      homepage_url    = "https://www.kleinbem.dev"
       required_checks = ["build"] # job name in kleinbem-site/.github/workflows/ci.yaml
-      topics          = ["astro", "svelte", "tailwindcss", "personal-website"]
+      topics          = ["cloudflare-workers", "mcp", "personal-website", "svelte", "sveltekit", "tailwindcss", "typescript"]
     }
     "skills" = {
       description     = "Agent skills (Claude Code plugin marketplace): nixpkgs contributions, kleinbem fleet"
@@ -167,12 +172,14 @@ locals {
     }
     "layerstream-plugin" = {
       description     = "Out-of-core GGUF layer-streaming inference engine and Mesh-LLM v3 plugin (zero-patch llama.cpp, CUDA/Vulkan/Metal, dense & sparse MoE)"
+      homepage_url    = "https://www.kleinbem.dev/blog/layerstream-orin-nano-benchmarks"
       required_checks = ["check"] # job in .github/workflows/ci.yml
       fleet_lint      = false     # no fleet-lint workflow yet
       topics          = ["cuda", "edge-ai", "gguf", "jetson", "llama-cpp", "mesh-llm", "metal", "moe", "rust", "vulkan"]
     }
     "mesh-distill-plugin" = {
       description     = "Idle-GPU MoA distillation engine, deterministic SQLite/jq verifier, Go/No-Go promotion gate, and Mesh-LLM v3 trainer plugin"
+      homepage_url    = "https://www.kleinbem.dev/blog/mesh-distill-plugin-orin-nano"
       required_checks = ["check"] # job in .github/workflows/ci.yml
       topics          = ["distillation", "dpo", "edge-ai", "gguf", "jetson", "lora", "mesh-llm", "mixture-of-agents", "nix-flakes", "rust"]
       extra_labels = {
@@ -181,6 +188,7 @@ locals {
     }
     "hf-bench" = {
       description     = "Edge & local LLM quantization, KL-divergence evaluation, and hardware power/throughput benchmarking for Hugging Face"
+      homepage_url    = "https://huggingface.co/spaces/kleinbem/edge-llm-pareto"
       required_checks = ["check"] # job name in .github/workflows/ci.yaml
       topics          = ["huggingface", "llama-cpp", "gguf", "quantization", "edge-ai", "jetson-orin-nano", "nixos", "sveltekit"]
     }
@@ -245,8 +253,9 @@ locals {
     }
     # Renders the org profile (profile/README.md).
     ".github" = {
-      description = "Profile README of the kleinbem-dev organization"
-      fleet_lint  = false # README only, no CI
+      description  = "Profile README of the kleinbem-dev organization"
+      homepage_url = "https://www.kleinbem.dev"
+      fleet_lint   = false # README only, no CI
     }
     # A transfer switches secret scanning and push protection off and drops
     # the ruleset's admin bypass; the next apply restores them.
