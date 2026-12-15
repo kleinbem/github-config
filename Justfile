@@ -44,16 +44,20 @@ forget repo:
     TOFU=$(command -v tofu 2>/dev/null || echo "nix develop --command tofu")
     source scripts/r2-env.sh
     $TOFU init -input=false -backend-config=.r2-endpoint.hcl
-    mapfile -t addrs < <($TOFU state list | grep -F '["{{repo}}"]')
+    # Listed first: a failed listing must not read as "nothing in state".
+    listing=$($TOFU state list)
+    mapfile -t addrs < <(grep -F '["{{repo}}"]' <<<"$listing" || true)
     if [ ${#addrs[@]} -eq 0 ]; then echo "Nothing in state for {{repo}}."; exit 0; fi
     printf '  %s\n' "${addrs[@]}"
     $TOFU state rm "${addrs[@]}"
 
-# One-time: migrate the existing local state into R2.
-migrate-state: init
+# One-time: migrate the existing local state into R2. Not behind `init`: a
+# plain init refuses a backend change, and its R2 environment would not reach here.
+migrate-state:
     #!/usr/bin/env bash
     set -euo pipefail
     TOFU=$(command -v tofu 2>/dev/null || echo "nix develop --command tofu")
+    source scripts/r2-env.sh
     $TOFU init -migrate-state -backend-config=.r2-endpoint.hcl
 
 # --- Observability (read-only reporting) -----------------------------------
