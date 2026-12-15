@@ -39,7 +39,7 @@ config) so CI drift detection is exact.
 ### Day-to-day (GitOps)
 We use a full **Enterprise GitOps** pipeline to manage infrastructure safely:
 
-1. **Plan:** Open a Pull Request. GitHub Actions will automatically run `tofu plan` and comment the exact drift detection results on the PR.
+1. **Plan:** Open a Pull Request. GitHub Actions will automatically run `tofu plan` and write the result to the `plan` check's job summary (no PR comment). The summary holds the last 60 kB; a longer plan is complete in the `tofu plan` step log.
 2. **Apply:** Once approved, merge the PR into `main`. GitHub Actions will seamlessly authenticate and run `tofu apply -auto-approve` in the cloud.
 
 You no longer need to execute `just apply` locally!
@@ -53,8 +53,15 @@ just report     # regenerate DASHBOARD.md + governance-report.json
 just traffic    # append today's views/clones to traffic_data/
 ```
 
-Runs weekly via `.github/workflows/governance.yaml` (needs a read-only
-`GOVERNANCE_PAT` secret with Metadata + Contents read on all repos).
+Runs weekly via `.github/workflows/governance.yaml` as the read-only
+kleinbem-plan App (`PLAN_APP_ID`/`PLAN_APP_PRIVATE_KEY`: Administration, Actions,
+Contents and Issues read). When the report changed on `main`, its `publish` job
+opens the PR with the write App (`APP_ID`/`APP_PRIVATE_KEY`).
+
+Locally both commands use your `gh` login. The traffic API needs Administration
+read (fine-grained token) or push access. `just traffic` leaves out a repo when
+both its requests (views, clones) fail; when only one fails, that half is
+recorded as 0, so check the command's `gh api … failed` lines before trusting a 0.
 
 ## Configuration
 
