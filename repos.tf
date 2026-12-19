@@ -269,6 +269,11 @@ locals {
       required_checks = ["check"]
       topics          = ["nixos", "nix-flakes", "nixos-modules", "containers", "systemd"]
     }
+    "nix-surveyor" = {
+      description     = "Survey a NixOS flake: option index, import map, reverse dependencies, change impact and convention lint"
+      required_checks = ["check"] # job in .github/workflows/ci.yaml
+      topics          = ["nixos", "nix-flakes", "nixos-modules", "python", "documentation", "static-analysis"]
+    }
     "cadre" = {
       description     = "Private AI teammates on your own compute (powered by Goose over local inference: Ollama, MeshLLM)"
       required_checks = ["check"]
