@@ -271,6 +271,7 @@ locals {
     }
     "nix-surveyor" = {
       description     = "Survey a NixOS flake: option index, import map, reverse dependencies, change impact and convention lint"
+      homepage_url    = "https://www.kleinbem.dev"
       required_checks = ["check"] # job in .github/workflows/ci.yaml
       topics          = ["nixos", "nix-flakes", "nixos-modules", "python", "documentation", "static-analysis"]
     }
