@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-15 05:20 UTC",
+  "generated": "2026-12-21 18:21 UTC",
   "repos": [
     {
       "repo": "nix-config",
       "visibility": "public",
-      "branches": 5,
-      "open_issues": 18,
+      "branches": 11,
+      "open_issues": 17,
       "stale_branches": 0,
       "workflows_active": 18,
       "workflows_disabled": 0,
@@ -17,7 +17,7 @@
       "repo": "nix-packages",
       "visibility": "public",
       "branches": 3,
-      "open_issues": 9,
+      "open_issues": 10,
       "stale_branches": 0,
       "workflows_active": 25,
       "workflows_disabled": 0,
@@ -26,100 +26,12 @@
       "has_description": true
     },
     {
-      "repo": "nix-omarchy",
-      "visibility": "public",
-      "branches": 2,
-      "open_issues": 3,
-      "stale_branches": 0,
-      "workflows_active": 8,
-      "workflows_disabled": 0,
-      "community_score": 0,
-      "ai_tools": [],
-      "has_description": true
-    },
-    {
-      "repo": "mesh-llm-ci",
+      "repo": "layerstream-plugin",
       "visibility": "public",
       "branches": 3,
-      "open_issues": 0,
+      "open_issues": 2,
       "stale_branches": 0,
-      "workflows_active": 6,
-      "workflows_disabled": 0,
-      "community_score": 0,
-      "ai_tools": [],
-      "has_description": true
-    },
-    {
-      "repo": "nix-presets",
-      "visibility": "public",
-      "branches": 2,
-      "open_issues": 3,
-      "stale_branches": 0,
-      "workflows_active": 8,
-      "workflows_disabled": 0,
-      "community_score": 0,
-      "ai_tools": [],
-      "has_description": true
-    },
-    {
-      "repo": "nix",
-      "visibility": "public",
-      "branches": 4,
-      "open_issues": 1,
-      "stale_branches": 0,
-      "workflows_active": 6,
-      "workflows_disabled": 0,
-      "community_score": 25,
-      "ai_tools": [
-        "Antigravity"
-      ],
-      "has_description": true
-    },
-    {
-      "repo": "skills",
-      "visibility": "public",
-      "branches": 3,
-      "open_issues": 3,
-      "stale_branches": 0,
-      "workflows_active": 4,
-      "workflows_disabled": 0,
-      "community_score": 0,
-      "ai_tools": [],
-      "has_description": true
-    },
-    {
-      "repo": "kleinbem",
-      "visibility": "public",
-      "branches": 2,
-      "open_issues": 3,
-      "stale_branches": 0,
-      "workflows_active": 8,
-      "workflows_disabled": 0,
-      "community_score": 0,
-      "ai_tools": [],
-      "has_description": true
-    },
-    {
-      "repo": "kleinbem-site",
-      "visibility": "public",
-      "branches": 2,
-      "open_issues": 0,
-      "stale_branches": 0,
-      "workflows_active": 4,
-      "workflows_disabled": 0,
-      "community_score": 0,
-      "ai_tools": [
-        "Claude"
-      ],
-      "has_description": true
-    },
-    {
-      "repo": "aur-packages",
-      "visibility": "public",
-      "branches": 4,
-      "open_issues": 0,
-      "stale_branches": 0,
-      "workflows_active": 3,
+      "workflows_active": 9,
       "workflows_disabled": 0,
       "community_score": 0,
       "ai_tools": [],
@@ -138,96 +50,24 @@
       "has_description": true
     },
     {
-      "repo": "github-config",
-      "visibility": "public",
-      "branches": 1,
-      "open_issues": 1,
-      "stale_branches": 0,
-      "workflows_active": 5,
-      "workflows_disabled": 0,
-      "community_score": 0,
-      "ai_tools": [],
-      "has_description": true
-    },
-    {
-      "repo": "nix-toolbox",
-      "visibility": "public",
-      "branches": 1,
-      "open_issues": 0,
-      "stale_branches": 0,
-      "workflows_active": 3,
-      "workflows_disabled": 0,
-      "community_score": 0,
-      "ai_tools": [],
-      "has_description": true
-    },
-    {
-      "repo": "nix-hardware",
-      "visibility": "public",
-      "branches": 2,
-      "open_issues": 2,
-      "stale_branches": 0,
-      "workflows_active": 5,
-      "workflows_disabled": 0,
-      "community_score": 0,
-      "ai_tools": [],
-      "has_description": true
-    },
-    {
-      "repo": "jj-toolbox",
-      "visibility": "public",
-      "branches": 1,
-      "open_issues": 0,
-      "stale_branches": 0,
-      "workflows_active": 3,
-      "workflows_disabled": 0,
-      "community_score": 0,
-      "ai_tools": [],
-      "has_description": true
-    },
-    {
-      "repo": "nix-templates",
-      "visibility": "public",
-      "branches": 1,
-      "open_issues": 0,
-      "stale_branches": 0,
-      "workflows_active": 5,
-      "workflows_disabled": 0,
-      "community_score": 0,
-      "ai_tools": [],
-      "has_description": true
-    },
-    {
-      "repo": "nixpkgs",
-      "visibility": "public",
-      "branches": 327,
-      "open_issues": 0,
-      "stale_branches": 141,
-      "workflows_active": 17,
-      "workflows_disabled": 0,
-      "community_score": 25,
-      "ai_tools": [],
-      "has_description": true
-    },
-    {
-      "repo": "mesh-dev-plugin",
+      "repo": "nix-omarchy",
       "visibility": "public",
       "branches": 3,
-      "open_issues": 1,
+      "open_issues": 2,
       "stale_branches": 0,
-      "workflows_active": 7,
+      "workflows_active": 9,
       "workflows_disabled": 0,
       "community_score": 0,
       "ai_tools": [],
       "has_description": true
     },
     {
-      "repo": "nix-devshells",
+      "repo": "nix-presets",
       "visibility": "public",
-      "branches": 2,
-      "open_issues": 0,
+      "branches": 3,
+      "open_issues": 3,
       "stale_branches": 0,
-      "workflows_active": 7,
+      "workflows_active": 8,
       "workflows_disabled": 0,
       "community_score": 0,
       "ai_tools": [],
@@ -246,7 +86,155 @@
       "has_description": true
     },
     {
+      "repo": "nix-hardware",
+      "visibility": "public",
+      "branches": 3,
+      "open_issues": 2,
+      "stale_branches": 0,
+      "workflows_active": 5,
+      "workflows_disabled": 0,
+      "community_score": 0,
+      "ai_tools": [],
+      "has_description": true
+    },
+    {
+      "repo": "nix-templates",
+      "visibility": "public",
+      "branches": 2,
+      "open_issues": 0,
+      "stale_branches": 0,
+      "workflows_active": 5,
+      "workflows_disabled": 0,
+      "community_score": 0,
+      "ai_tools": [],
+      "has_description": true
+    },
+    {
+      "repo": "nix-devshells",
+      "visibility": "public",
+      "branches": 1,
+      "open_issues": 0,
+      "stale_branches": 0,
+      "workflows_active": 7,
+      "workflows_disabled": 0,
+      "community_score": 0,
+      "ai_tools": [],
+      "has_description": true
+    },
+    {
+      "repo": "kleinbem-site",
+      "visibility": "public",
+      "branches": 1,
+      "open_issues": 1,
+      "stale_branches": 0,
+      "workflows_active": 4,
+      "workflows_disabled": 0,
+      "community_score": 0,
+      "ai_tools": [
+        "Claude"
+      ],
+      "has_description": true
+    },
+    {
+      "repo": "nix",
+      "visibility": "public",
+      "branches": 6,
+      "open_issues": 1,
+      "stale_branches": 0,
+      "workflows_active": 6,
+      "workflows_disabled": 0,
+      "community_score": 25,
+      "ai_tools": [
+        "Antigravity"
+      ],
+      "has_description": true
+    },
+    {
+      "repo": "nix-detour-fleet",
+      "visibility": "public",
+      "branches": 2,
+      "open_issues": 0,
+      "stale_branches": 0,
+      "workflows_active": 4,
+      "workflows_disabled": 0,
+      "community_score": 0,
+      "ai_tools": [],
+      "has_description": true
+    },
+    {
+      "repo": "kleinbem",
+      "visibility": "public",
+      "branches": 3,
+      "open_issues": 3,
+      "stale_branches": 0,
+      "workflows_active": 8,
+      "workflows_disabled": 0,
+      "community_score": 0,
+      "ai_tools": [],
+      "has_description": true
+    },
+    {
+      "repo": "github-config",
+      "visibility": "public",
+      "branches": 3,
+      "open_issues": 1,
+      "stale_branches": 0,
+      "workflows_active": 5,
+      "workflows_disabled": 0,
+      "community_score": 0,
+      "ai_tools": [],
+      "has_description": true
+    },
+    {
+      "repo": "actions",
+      "visibility": "public",
+      "branches": 1,
+      "open_issues": 0,
+      "stale_branches": 0,
+      "workflows_active": 7,
+      "workflows_disabled": 0,
+      "community_score": 0,
+      "ai_tools": [],
+      "has_description": true
+    },
+    {
+      "repo": "skills",
+      "visibility": "public",
+      "branches": 1,
+      "open_issues": 3,
+      "stale_branches": 0,
+      "workflows_active": 4,
+      "workflows_disabled": 0,
+      "community_score": 0,
+      "ai_tools": [],
+      "has_description": true
+    },
+    {
       "repo": "hf-bench",
+      "visibility": "public",
+      "branches": 1,
+      "open_issues": 0,
+      "stale_branches": 0,
+      "workflows_active": 3,
+      "workflows_disabled": 0,
+      "community_score": 0,
+      "ai_tools": [],
+      "has_description": true
+    },
+    {
+      "repo": "jj-toolbox",
+      "visibility": "public",
+      "branches": 1,
+      "open_issues": 0,
+      "stale_branches": 0,
+      "workflows_active": 3,
+      "workflows_disabled": 0,
+      "community_score": 0,
+      "ai_tools": [],
+      "has_description": true
+    },
+    {
+      "repo": "web-config",
       "visibility": "public",
       "branches": 2,
       "open_issues": 0,
@@ -258,12 +246,26 @@
       "has_description": true
     },
     {
-      "repo": "layerstream-plugin",
+      "repo": "openwrt",
       "visibility": "public",
-      "branches": 4,
-      "open_issues": 3,
+      "branches": 1,
+      "open_issues": 0,
       "stale_branches": 0,
-      "workflows_active": 9,
+      "workflows_active": 2,
+      "workflows_disabled": 0,
+      "community_score": 25,
+      "ai_tools": [
+        "Antigravity"
+      ],
+      "has_description": true
+    },
+    {
+      "repo": "nix-toolbox",
+      "visibility": "public",
+      "branches": 1,
+      "open_issues": 0,
+      "stale_branches": 0,
+      "workflows_active": 3,
       "workflows_disabled": 0,
       "community_score": 0,
       "ai_tools": [],
@@ -272,7 +274,7 @@
     {
       "repo": "nixpkgs-review-gha",
       "visibility": "public",
-      "branches": 7,
+      "branches": 6,
       "open_issues": 0,
       "stale_branches": 0,
       "workflows_active": 5,
@@ -282,19 +284,19 @@
       "has_description": true
     },
     {
-      "repo": "mesh-llm",
+      "repo": "mesh-llm-ci",
       "visibility": "public",
-      "branches": 561,
+      "branches": 1,
       "open_issues": 0,
-      "stale_branches": 259,
-      "workflows_active": 1,
-      "workflows_disabled": 7,
-      "community_score": 50,
+      "stale_branches": 0,
+      "workflows_active": 6,
+      "workflows_disabled": 0,
+      "community_score": 0,
       "ai_tools": [],
       "has_description": true
     },
     {
-      "repo": "actions",
+      "repo": "mesh-dev-plugin",
       "visibility": "public",
       "branches": 2,
       "open_issues": 1,
@@ -306,19 +308,19 @@
       "has_description": true
     },
     {
-      "repo": "nix-detour-fleet",
+      "repo": "chrome-open-in-app",
       "visibility": "public",
       "branches": 1,
       "open_issues": 0,
       "stale_branches": 0,
-      "workflows_active": 4,
+      "workflows_active": 5,
       "workflows_disabled": 0,
       "community_score": 0,
       "ai_tools": [],
       "has_description": true
     },
     {
-      "repo": "chrome-open-in-app",
+      "repo": "aur-packages",
       "visibility": "public",
       "branches": 3,
       "open_issues": 0,
@@ -330,12 +332,12 @@
       "has_description": true
     },
     {
-      "repo": "meet-cue",
+      "repo": "android-config",
       "visibility": "public",
-      "branches": 2,
+      "branches": 1,
       "open_issues": 0,
       "stale_branches": 0,
-      "workflows_active": 0,
+      "workflows_active": 2,
       "workflows_disabled": 0,
       "community_score": 0,
       "ai_tools": [],
@@ -354,12 +356,36 @@
       "has_description": true
     },
     {
-      "repo": "web-config",
+      "repo": "nixpkgs",
       "visibility": "public",
-      "branches": 4,
+      "branches": 333,
+      "open_issues": 0,
+      "stale_branches": 152,
+      "workflows_active": 17,
+      "workflows_disabled": 0,
+      "community_score": 25,
+      "ai_tools": [],
+      "has_description": true
+    },
+    {
+      "repo": "mesh-llm",
+      "visibility": "public",
+      "branches": 568,
+      "open_issues": 0,
+      "stale_branches": 269,
+      "workflows_active": 1,
+      "workflows_disabled": 7,
+      "community_score": 50,
+      "ai_tools": [],
+      "has_description": true
+    },
+    {
+      "repo": "meet-cue",
+      "visibility": "public",
+      "branches": 2,
       "open_issues": 0,
       "stale_branches": 0,
-      "workflows_active": 3,
+      "workflows_active": 0,
       "workflows_disabled": 0,
       "community_score": 0,
       "ai_tools": [],
@@ -368,7 +394,7 @@
     {
       "repo": "openwrt-config",
       "visibility": "public",
-      "branches": 3,
+      "branches": 4,
       "open_issues": 0,
       "stale_branches": 0,
       "workflows_active": 3,
@@ -382,8 +408,8 @@
     {
       "repo": "openwrt-builder",
       "visibility": "public",
-      "branches": 1,
-      "open_issues": 0,
+      "branches": 2,
+      "open_issues": 3,
       "stale_branches": 0,
       "workflows_active": 4,
       "workflows_disabled": 0,
@@ -391,32 +417,6 @@
       "ai_tools": [
         "Antigravity"
       ],
-      "has_description": true
-    },
-    {
-      "repo": "openwrt",
-      "visibility": "public",
-      "branches": 1,
-      "open_issues": 0,
-      "stale_branches": 0,
-      "workflows_active": 2,
-      "workflows_disabled": 0,
-      "community_score": 25,
-      "ai_tools": [
-        "Antigravity"
-      ],
-      "has_description": true
-    },
-    {
-      "repo": "android-config",
-      "visibility": "public",
-      "branches": 1,
-      "open_issues": 0,
-      "stale_branches": 0,
-      "workflows_active": 2,
-      "workflows_disabled": 0,
-      "community_score": 0,
-      "ai_tools": [],
       "has_description": true
     },
     {
@@ -472,7 +472,7 @@
       "visibility": "public",
       "branches": 87,
       "open_issues": 0,
-      "stale_branches": 64,
+      "stale_branches": 66,
       "workflows_active": 1,
       "workflows_disabled": 0,
       "community_score": 0,
@@ -482,7 +482,7 @@
     {
       "repo": "skippy",
       "visibility": "public",
-      "branches": 46,
+      "branches": 47,
       "open_issues": 0,
       "stale_branches": 0,
       "workflows_active": 4,
@@ -494,7 +494,7 @@
     {
       "repo": "buzz-app",
       "visibility": "public",
-      "branches": 757,
+      "branches": 758,
       "open_issues": 0,
       "stale_branches": 0,
       "workflows_active": 6,
@@ -532,7 +532,7 @@
       "visibility": "public",
       "branches": 17,
       "open_issues": 0,
-      "stale_branches": 2,
+      "stale_branches": 3,
       "workflows_active": 6,
       "workflows_disabled": 1,
       "community_score": 0,
@@ -726,7 +726,7 @@
       "visibility": "public",
       "branches": 879,
       "open_issues": 0,
-      "stale_branches": 577,
+      "stale_branches": 586,
       "workflows_active": 6,
       "workflows_disabled": 0,
       "community_score": 75,
@@ -774,9 +774,9 @@
     {
       "repo": "buzz",
       "visibility": "public",
-      "branches": 1101,
+      "branches": 1102,
       "open_issues": 0,
-      "stale_branches": 112,
+      "stale_branches": 139,
       "workflows_active": 0,
       "workflows_disabled": 0,
       "community_score": 75,
@@ -834,6 +834,58 @@
       "has_description": true
     },
     {
+      "repo": "cadre",
+      "visibility": "public",
+      "branches": 2,
+      "open_issues": 1,
+      "stale_branches": 0,
+      "workflows_active": 4,
+      "workflows_disabled": 0,
+      "community_score": 0,
+      "ai_tools": [],
+      "has_description": true
+    },
+    {
+      "repo": "nix-surveyor",
+      "visibility": "public",
+      "branches": 1,
+      "open_issues": 1,
+      "stale_branches": 0,
+      "workflows_active": 5,
+      "workflows_disabled": 0,
+      "community_score": 0,
+      "ai_tools": [],
+      "has_description": true
+    },
+    {
+      "repo": "nix-detour",
+      "visibility": "public",
+      "branches": 2,
+      "open_issues": 1,
+      "stale_branches": 0,
+      "workflows_active": 6,
+      "workflows_disabled": 0,
+      "community_score": 0,
+      "ai_tools": [
+        "Claude"
+      ],
+      "has_description": true
+    },
+    {
+      "repo": "revue",
+      "visibility": "public",
+      "branches": 2,
+      "open_issues": 3,
+      "stale_branches": 0,
+      "workflows_active": 5,
+      "workflows_disabled": 0,
+      "community_score": 0,
+      "ai_tools": [
+        "Claude"
+      ],
+      "has_description": true
+    },
+    {
       "repo": "foyer",
       "visibility": "public",
       "branches": 2,
@@ -846,12 +898,12 @@
       "has_description": true
     },
     {
-      "repo": "cadre",
+      "repo": "attic-ui",
       "visibility": "public",
-      "branches": 3,
-      "open_issues": 2,
+      "branches": 2,
+      "open_issues": 1,
       "stale_branches": 0,
-      "workflows_active": 4,
+      "workflows_active": 3,
       "workflows_disabled": 0,
       "community_score": 0,
       "ai_tools": [],
@@ -870,46 +922,6 @@
       "has_description": true
     },
     {
-      "repo": "nix-detour",
-      "visibility": "public",
-      "branches": 3,
-      "open_issues": 1,
-      "stale_branches": 0,
-      "workflows_active": 6,
-      "workflows_disabled": 0,
-      "community_score": 0,
-      "ai_tools": [
-        "Claude"
-      ],
-      "has_description": true
-    },
-    {
-      "repo": "coderabbit-steward",
-      "visibility": "public",
-      "branches": 5,
-      "open_issues": 1,
-      "stale_branches": 0,
-      "workflows_active": 5,
-      "workflows_disabled": 0,
-      "community_score": 0,
-      "ai_tools": [],
-      "has_description": true
-    },
-    {
-      "repo": "revue",
-      "visibility": "public",
-      "branches": 5,
-      "open_issues": 4,
-      "stale_branches": 0,
-      "workflows_active": 5,
-      "workflows_disabled": 0,
-      "community_score": 0,
-      "ai_tools": [
-        "Claude"
-      ],
-      "has_description": true
-    },
-    {
       "repo": "nix-gantry",
       "visibility": "public",
       "branches": 1,
@@ -922,9 +934,9 @@
       "has_description": true
     },
     {
-      "repo": "attic-ui",
+      "repo": "coderabbit",
       "visibility": "public",
-      "branches": 2,
+      "branches": 1,
       "open_issues": 0,
       "stale_branches": 0,
       "workflows_active": 3,
@@ -934,12 +946,12 @@
       "has_description": true
     },
     {
-      "repo": "coderabbit",
+      "repo": "coderabbit-steward",
       "visibility": "public",
-      "branches": 1,
-      "open_issues": 0,
+      "branches": 2,
+      "open_issues": 1,
       "stale_branches": 0,
-      "workflows_active": 3,
+      "workflows_active": 5,
       "workflows_disabled": 0,
       "community_score": 0,
       "ai_tools": [],
