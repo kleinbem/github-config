@@ -167,6 +167,7 @@ locals {
     }
     "mesh-dev-plugin" = {
       description     = "Zero-GPU developer & test plugin for Mesh-LLM: programmable fake OpenAI models, supervision fault injection, and live observation/exchange inspection"
+      homepage_url    = "https://www.kleinbem.dev"
       required_checks = ["check"] # job in .github/workflows/ci.yml
       topics          = ["mesh-llm", "rust", "nix-flakes", "testing", "security"]
     }
@@ -261,11 +262,13 @@ locals {
     # the ruleset's admin bypass; the next apply restores them.
     "nix-detour" = {
       description     = "Hold broken packages back from nixos-unstable and run packages from open nixpkgs PRs, until nixpkgs catches up"
+      homepage_url    = "https://www.kleinbem.dev"
       required_checks = ["check"]
       topics          = ["nixos", "nix-flakes", "nixpkgs"]
     }
     "nix-gantry" = {
       description     = "CI builds once; hosts fetch a manifest and atomically swap in a NixOS/systemd-nspawn container. No evaluation or building on the host."
+      homepage_url    = "https://www.kleinbem.dev"
       required_checks = ["check"]
       topics          = ["nixos", "nix-flakes", "nixos-modules", "containers", "systemd"]
     }
@@ -277,26 +280,31 @@ locals {
     }
     "cadre" = {
       description     = "Private AI teammates on your own compute (powered by Goose over local inference: Ollama, MeshLLM)"
+      homepage_url    = "https://www.kleinbem.dev"
       required_checks = ["check"]
       topics          = ["nixos", "nix-flakes", "nixos-modules", "ai-agents", "llm", "local-llm", "self-hosted", "mesh-llm", "goose", "ollama"]
     }
     "revue" = {
       description     = "Nix-native AI PR code review engine with subscription fallback (Claude, Gemini, Ollama) and Forgejo support"
+      homepage_url    = "https://www.kleinbem.dev"
       required_checks = ["check"] # job in .github/workflows/ci.yml
       topics          = ["nix-flakes", "code-review", "ai", "llm", "ollama", "forgejo", "rust", "svelte"]
     }
     "foyer" = {
       description     = "Next-generation lightweight homelab portal and service launchpad for the kleinbem fleet"
+      homepage_url    = "https://www.kleinbem.dev"
       required_checks = ["check"] # job in .github/workflows/ci.yml
       topics          = ["svelte", "sveltekit", "homelab", "dashboard", "nixos", "nix-flakes", "tailwind"]
     }
     "attic-ui" = {
       description     = "Next-generation web interface and store inspector for Attic Nix binary cache"
+      homepage_url    = "https://www.kleinbem.dev"
       required_checks = ["check"] # job in .github/workflows/ci.yml
       topics          = ["svelte", "sveltekit", "attic", "nix", "nix-binary-cache", "nixos", "nix-flakes", "tailwind"]
     }
     "coderabbit-steward" = {
       description     = "Budget tracker, scheduler, coverage map, and findings steward for CodeRabbit OSS"
+      homepage_url    = "https://www.kleinbem.dev"
       required_checks = ["check"] # job in .github/workflows/ci.yml
       topics          = ["coderabbit", "rust", "svelte", "sveltekit", "nix-flakes", "github-app"]
     }
