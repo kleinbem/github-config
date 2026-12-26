@@ -124,8 +124,10 @@ resource "github_repository_ruleset" "main" {
     non_fast_forward        = true
     required_linear_history = true
     # Touchless with jj's `signing.behavior = "own"` and the no-touch SSH-FIDO
-    # key (jj config in nix-presets/vcs.nix).
-    required_signatures = true
+    # key (jj config in nix-presets/vcs.nix). Disabled on external-facing OSS
+    # repos where contributors rarely configure commit signing; GitHub still
+    # signs the resulting squash-merge commit on main.
+    required_signatures = each.value.required_signatures
 
     # CodeRabbit (config in <owner>/coderabbit): unresolved threads block the
     # merge. Bot PRs report "skipped" and a rate-limited review passes, so
