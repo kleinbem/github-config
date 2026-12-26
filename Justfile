@@ -38,22 +38,35 @@ apply:
     $TOFU apply
 
 # Forget a repo's resources from state without touching GitHub (archived repos).
-forget repo:
+# owner: user (kleinbem) or org (kleinbem-dev), needed when both have the repo.
+forget repo owner="":
+    #!/usr/bin/env bash
+    set -euo pipefail
+    case "{{owner}}" in "" | user | org) ;; *) echo "owner must be user or org, got {{owner}}." >&2; exit 1 ;; esac
+    TOFU=$(command -v tofu 2>/dev/null || echo "nix develop --command tofu")
+    source scripts/r2-env.sh
+    $TOFU init -input=false -backend-config=.r2-endpoint.hcl
+    # Listed first: a failed listing must not read as "nothing in state".
+    listing=$($TOFU state list)
+    matches=$(grep -F '["{{repo}}"]' <<<"$listing" || true)
+    if [ -n "{{owner}}" ]; then
+        matches=$(grep '^module\.{{owner}}\.' <<<"$matches" || true)
+    elif grep -q '^module\.user\.' <<<"$matches" && grep -q '^module\.org\.' <<<"$matches"; then
+        echo "{{repo}} is in state under both owners: run just forget {{repo}} user (or org)." >&2
+        exit 1
+    fi
+    if [ -z "$matches" ]; then echo "Nothing in state for {{repo}}."; exit 0; fi
+    mapfile -t addrs <<<"$matches"
+    printf '  %s\n' "${addrs[@]}"
+    $TOFU state rm "${addrs[@]}"
+
+# One-time: migrate the existing local state into R2. Not behind `init`: a
+# plain init refuses a backend change, and its R2 environment would not reach here.
+migrate-state:
     #!/usr/bin/env bash
     set -euo pipefail
     TOFU=$(command -v tofu 2>/dev/null || echo "nix develop --command tofu")
     source scripts/r2-env.sh
-    $TOFU init -input=false -backend-config=.r2-endpoint.hcl
-    mapfile -t addrs < <($TOFU state list | grep -F '["{{repo}}"]')
-    if [ ${#addrs[@]} -eq 0 ]; then echo "Nothing in state for {{repo}}."; exit 0; fi
-    printf '  %s\n' "${addrs[@]}"
-    $TOFU state rm "${addrs[@]}"
-
-# One-time: migrate the existing local state into R2.
-migrate-state: init
-    #!/usr/bin/env bash
-    set -euo pipefail
-    TOFU=$(command -v tofu 2>/dev/null || echo "nix develop --command tofu")
     $TOFU init -migrate-state -backend-config=.r2-endpoint.hcl
 
 # --- Observability (read-only reporting) -----------------------------------
