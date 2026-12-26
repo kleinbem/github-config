@@ -29,6 +29,7 @@ locals {
     vulnerability_alerts        = true
     web_commit_signoff_required = true # DCO sign-off for any web-UI commits
     ruleset                     = true
+    required_signatures         = true # false on external-facing OSS repos (GitHub still signs squash merges)
     required_checks             = []
     fleet_lint                  = true # require the shared fleet-lint job (kleinbem/actions/lint)
     coderabbit                  = true # require the CodeRabbit review (modules/repos)
@@ -166,51 +167,58 @@ locals {
       topics      = ["mesh-llm", "github-actions", "ci", "cuda"]
     }
     "mesh-dev-plugin" = {
-      description     = "Zero-GPU developer & test plugin for Mesh-LLM: programmable fake OpenAI models, supervision fault injection, and live observation/exchange inspection"
-      homepage_url    = "https://www.kleinbem.dev"
-      required_checks = ["check"] # job in .github/workflows/ci.yml
-      topics          = ["mesh-llm", "rust", "nix-flakes", "testing", "security"]
+      description         = "Zero-GPU developer & test plugin for Mesh-LLM: programmable fake OpenAI models, supervision fault injection, and live observation/exchange inspection"
+      homepage_url        = "https://www.kleinbem.dev"
+      required_signatures = false
+      required_checks     = ["check"] # job in .github/workflows/ci.yml
+      topics              = ["mesh-llm", "rust", "nix-flakes", "testing", "security"]
     }
     "layerstream-plugin" = {
-      description     = "Out-of-core GGUF layer-streaming inference engine and Mesh-LLM v3 plugin (zero-patch llama.cpp, CUDA/Vulkan/Metal, dense & sparse MoE)"
-      homepage_url    = "https://www.kleinbem.dev/blog/layerstream-orin-nano-benchmarks"
-      required_checks = ["check"] # job in .github/workflows/ci.yml
-      fleet_lint      = false     # no fleet-lint workflow yet
-      topics          = ["cuda", "edge-ai", "gguf", "jetson", "llama-cpp", "mesh-llm", "metal", "moe", "rust", "vulkan"]
+      description         = "Out-of-core GGUF layer-streaming inference engine and Mesh-LLM v3 plugin (zero-patch llama.cpp, CUDA/Vulkan/Metal, dense & sparse MoE)"
+      homepage_url        = "https://www.kleinbem.dev/blog/layerstream-orin-nano-benchmarks"
+      required_signatures = false
+      required_checks     = ["check"] # job in .github/workflows/ci.yml
+      fleet_lint          = false     # no fleet-lint workflow yet
+      topics              = ["cuda", "edge-ai", "gguf", "jetson", "llama-cpp", "mesh-llm", "metal", "moe", "rust", "vulkan"]
     }
     "mesh-distill-plugin" = {
-      description     = "Idle-GPU MoA distillation engine, deterministic SQLite/jq verifier, Go/No-Go promotion gate, and Mesh-LLM v3 trainer plugin"
-      homepage_url    = "https://www.kleinbem.dev/blog/mesh-distill-plugin-orin-nano"
-      required_checks = ["check"] # job in .github/workflows/ci.yml
-      topics          = ["distillation", "dpo", "edge-ai", "gguf", "jetson", "lora", "mesh-llm", "mixture-of-agents", "nix-flakes", "rust"]
+      description         = "Idle-GPU MoA distillation engine, deterministic SQLite/jq verifier, Go/No-Go promotion gate, and Mesh-LLM v3 trainer plugin"
+      homepage_url        = "https://www.kleinbem.dev/blog/mesh-distill-plugin-orin-nano"
+      required_signatures = false
+      required_checks     = ["check"] # job in .github/workflows/ci.yml
+      topics              = ["distillation", "dpo", "edge-ai", "gguf", "jetson", "lora", "mesh-llm", "mixture-of-agents", "nix-flakes", "rust"]
       extra_labels = {
         "python" = { color = "2b67c6", description = "Pull requests that update Python code" }
       }
     }
     "hf-bench" = {
-      description     = "Edge & local LLM quantization, KL-divergence evaluation, and hardware power/throughput benchmarking for Hugging Face"
-      homepage_url    = "https://huggingface.co/spaces/kleinbem/edge-llm-pareto"
-      required_checks = ["check"] # job name in .github/workflows/ci.yaml
-      topics          = ["huggingface", "llama-cpp", "gguf", "quantization", "edge-ai", "jetson-orin-nano", "nixos", "sveltekit"]
+      description         = "Edge & local LLM quantization, KL-divergence evaluation, and hardware power/throughput benchmarking for Hugging Face"
+      homepage_url        = "https://huggingface.co/spaces/kleinbem/edge-llm-pareto"
+      required_signatures = false
+      required_checks     = ["check"] # job name in .github/workflows/ci.yaml
+      topics              = ["huggingface", "llama-cpp", "gguf", "quantization", "edge-ai", "jetson-orin-nano", "nixos", "sveltekit"]
     }
     "chrome-open-in-app" = {
-      description     = "Move browser tabs into standalone PWA/app windows (Chrome extension + Go native host)"
-      required_checks = ["Lint, Test & Validate"] # job name in .github/workflows/ci.yaml
-      topics          = ["chrome-extension", "pwa", "native-messaging", "golang"]
+      description         = "Move browser tabs into standalone PWA/app windows (Chrome extension + Go native host)"
+      required_signatures = false
+      required_checks     = ["Lint, Test & Validate"] # job name in .github/workflows/ci.yaml
+      topics              = ["chrome-extension", "pwa", "native-messaging", "golang"]
     }
     "aur-packages" = {
       description = "Arch Linux PKGBUILDs for the AUR, built and checked in clean containers."
       topics      = ["archlinux", "aur", "pkgbuild"]
     }
     "jj-toolbox" = {
-      description     = "Portable jj (Jujutsu) helpers"
-      required_checks = ["lint"] # job name in .github/workflows/ci.yaml
-      topics          = ["jujutsu", "jj", "git", "cli"]
+      description         = "Portable jj (Jujutsu) helpers"
+      required_signatures = false
+      required_checks     = ["lint"] # job name in .github/workflows/ci.yaml
+      topics              = ["jujutsu", "jj", "git", "cli"]
     }
     "nix-toolbox" = {
-      description     = "Portable Nix flake dev-workflow tools"
-      required_checks = ["lint"] # job name in .github/workflows/ci.yaml
-      topics          = ["nix", "nix-flakes", "cli"]
+      description         = "Portable Nix flake dev-workflow tools"
+      required_signatures = false
+      required_checks     = ["lint"] # job name in .github/workflows/ci.yaml
+      topics              = ["nix", "nix-flakes", "cli"]
     }
     "android-config" = {
       description = "Declarative Android fleet configuration, ADB tuning, and Termux management"
@@ -310,8 +318,11 @@ locals {
     }
   }
 
+  # External-facing org repos don't require signed PR commits so outside
+  # contributors aren't blocked; GitHub still signs squash merges on main.
   org_repos = {
-    for name, ov in local.org_repo_overrides : name => merge(local.repo_defaults, ov)
+    for name, ov in local.org_repo_overrides :
+    name => merge(local.repo_defaults, { required_signatures = false }, ov)
   }
 
   # Standard label set.
