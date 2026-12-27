@@ -98,9 +98,25 @@ class GovernTests(unittest.TestCase):
 
             report_data = json.loads((root / "governance-report.json").read_text(encoding="utf-8"))
             self.assertEqual(len(report_data["repos"]), 1)
-            self.assertEqual(report_data["repos"][0]["repo"], "demo")
+            self.assertEqual(report_data["repos"][0]["repo"], "kleinbem/demo")
             dashboard = (root / "DASHBOARD.md").read_text(encoding="utf-8")
-            self.assertIn("| demo | public | 2 | 1 | 0 | 3/0 | 75% | Claude |", dashboard)
+            self.assertIn("| kleinbem/demo | public | 2 | 1 | 0 | 3/0 | 75% | Claude |", dashboard)
+
+    def test_traffic_keeps_same_named_repos_apart(self) -> None:
+        repos = [
+            {"name": "demo", "nameWithOwner": "kleinbem/demo"},
+            {"name": "demo", "nameWithOwner": "kleinbem-dev/demo"},
+        ]
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(
+            govern, "ROOT", Path(tmp)
+        ), mock.patch.object(govern, "repos", return_value=repos), mock.patch.object(
+            govern, "gh_json", return_value={"count": 3, "uniques": 1}
+        ):
+            govern.traffic()
+            (written,) = (Path(tmp) / "traffic_data").glob("*.json")
+            self.assertEqual(
+                sorted(json.loads(written.read_text())), ["kleinbem-dev/demo", "kleinbem/demo"]
+            )
 
 
 if __name__ == "__main__":
