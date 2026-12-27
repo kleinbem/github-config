@@ -34,7 +34,8 @@ module "org" {
 }
 
 # Keep `moved` blocks here only while an owner transfer is in flight and remove
-# them after apply. For repository renames, only move `github_repository`:
-# name-dependent child resources (labels, vulnerability alerts, Dependabot
-# updates) treat `repository` as ForceNew, so drop them from state and
-# re-import under the new name instead of moving them.
+# them after apply. For repository renames, move `github_repository.this`,
+# `github_repository_ruleset.main`, and `github_actions_repository_permissions.this`,
+# and forget/re-import the ForceNew name-dependent child resources
+# (`github_issue_labels.this`, `github_repository_vulnerability_alerts.this`,
+# `github_repository_dependabot_security_updates.this`) under the new name.

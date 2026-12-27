@@ -104,11 +104,12 @@ ship message="":
     if [ -f ../justfile ]; then
         exec just -f ../justfile jj::ship "$msg"
     fi
-    branch=$(git symbolic-ref --quiet --short HEAD || true)
-    if [ -z "$branch" ]; then
+    ref=$(git symbolic-ref --quiet HEAD || true)
+    if [[ "$ref" != refs/heads/* ]]; then
         echo "Refusing to ship from a detached HEAD. Create a branch first (e.g. git switch -c <branch>)." >&2
         exit 1
     fi
+    branch="${ref#refs/heads/}"
     if [ "$branch" = "main" ]; then
         echo "Refusing to push directly to main. Create a branch first (e.g. git switch -c <branch>)." >&2
         exit 1
@@ -124,7 +125,7 @@ ship message="":
     fi
     git push -u origin "refs/heads/$branch"
     if command -v gh >/dev/null 2>&1; then
-        pr_url=$(gh pr list --head "$branch" --state open --json url --jq '.[0].url // empty')
+        pr_url=$(gh pr list --base main --head "$branch" --state open --json url --jq '.[0].url // empty')
         if [ -n "$pr_url" ]; then
             echo "Updated open PR: $pr_url"
         else
