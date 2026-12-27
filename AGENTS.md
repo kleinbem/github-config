@@ -29,5 +29,5 @@ credentials in Actions secrets), only repo names and settings.
 ## Protected paths (human review required)
 
 Unattended runs must open `--draft` PRs without auto-merge for changes touching:
-- `repos.tf`, `github.tf`, `modules/repos/`, `backend.tf`, `main.tf` (live org/repo rulesets, permissions, and state backend)
-- `.github/workflows/` and `.github/scripts/destructive-changes.sh`
+- `repos.tf`, `github.tf`, `modules/repos/`, `backend.tf`, `main.tf`, `variables.tf`, `.terraform.lock.hcl` (live org/repo rulesets, permissions, provider lock, and state backend)
+- `.github/workflows/`, `.github/scripts/destructive-changes.sh`, and `AGENTS.md`
