@@ -25,3 +25,9 @@ credentials in Actions secrets), only repo names and settings.
 - `just report` regenerates `DASHBOARD.md`; it's observability only, never hand-edited.
 - `.terraform.lock.hcl` is committed and CI inits with `-lockfile=readonly`. To bump the provider: `tofu init -backend=false -upgrade`, then `tofu providers lock -platform=linux_amd64 -platform=linux_arm64 -platform=darwin_arm64`, and commit the lock.
 - The PR `plan` check fails when the plan deletes or replaces a resource or removes a label. If that is intended, add the `allow-destroy` label to the PR; the check reruns on label changes. The apply after the merge checks its own plan the same way against the merged PR's labels (manual runs: the `allow-destroy` input).
+
+## Protected paths (human review required)
+
+Unattended runs must open `--draft` PRs without auto-merge for changes touching:
+- `repos.tf`, `github.tf`, `modules/repos/`, `backend.tf`, `main.tf`, `variables.tf`, `.terraform.lock.hcl` (live org/repo rulesets, permissions, provider lock, and state backend)
+- `.github/workflows/`, `.github/scripts/destructive-changes.sh`, and `AGENTS.md`

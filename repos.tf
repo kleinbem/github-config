@@ -343,6 +343,10 @@ locals {
     # Set by coderabbit-steward: its review-only PRs and its findings issue.
     "cr-proactive" = { color = "bfdadc", description = "Review-only PR opened to review existing code; never merged" }
     "cr-findings"  = { color = "bfdadc", description = "Open CodeRabbit findings for this repo" }
+    # Fleet housekeeping & unattended-work automation labels.
+    "housekeeping" = { color = "d4c5f9", description = "Bounded hygiene/maintenance issue filed by fleet-housekeeping" }
+    "automerge"    = { color = "0e8a16", description = "Maintainer-approved for unattended auto-merge when CI + review pass" }
+    "too-big"      = { color = "fbca04", description = "Issue exceeds single-PR scope; needs splitting before unattended pickup" }
     # Dependabot adds one of these next to dependencies and creates it if it's
     # missing; a label missing here makes the apply's delete gate stop it.
     "github_actions" = { color = "000000", description = "Pull requests that update GitHub Actions code" }
