@@ -102,7 +102,7 @@ def report() -> None:
         repo = (counts.get("data") or {}).get("repository") or {}
         active, disabled = workflow_counts(full)
         rows.append({
-            "repo": r["name"],
+            "repo": full,
             "visibility": r["visibility"].lower(),
             "branches": (repo.get("refs") or {}).get("totalCount", 0),
             "open_issues": (repo.get("issues") or {}).get("totalCount", 0),
@@ -138,11 +138,11 @@ def traffic() -> None:
     day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     out = {}
     for r in repos():
-        full, name = r["nameWithOwner"], r["name"]
+        full = r["nameWithOwner"]
         views = gh_json("api", f"repos/{full}/traffic/views", default={}) or {}
         clones = gh_json("api", f"repos/{full}/traffic/clones", default={}) or {}
         if views or clones:
-            out[name] = {
+            out[full] = {
                 "views": views.get("count", 0), "unique_views": views.get("uniques", 0),
                 "clones": clones.get("count", 0), "unique_clones": clones.get("uniques", 0),
             }
