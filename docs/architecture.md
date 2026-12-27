@@ -21,7 +21,7 @@ flowchart LR
 | `repos.tf` | Declarative map of every managed `kleinbem` and `kleinbem-dev` repository and its settings. | `repos.tf` |
 | `github.tf`, `main.tf`, `variables.tf`, `backend.tf` | OpenTofu root configuration, GitHub App authentication (`app_auth`), imports, and R2 state backend. | `github.tf`, `main.tf`, `backend.tf` |
 | `modules/repos/` | Reusable Terraform module managing repository settings, branch-protection rulesets, labels, and security features. | `modules/repos/` |
-| `scripts/govern.py` | Read-only governance reporter regenerating `DASHBOARD.md` and `governance-report.json`. | `scripts/govern.py` |
+| `scripts/govern.py`, `tests/` | Read-only governance reporter regenerating `DASHBOARD.md` and `governance-report.json`, verified by `tests/test_govern.py`. | `scripts/govern.py`, `tests/test_govern.py` |
 | `Justfile`, `flake.nix` | Local OpenTofu/reporting recipes and reproducible dev environment. | `Justfile`, `flake.nix` |
 
 ## Invariants
