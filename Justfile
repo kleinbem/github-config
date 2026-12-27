@@ -96,5 +96,41 @@ push-all:
     @if [ -f ../justfile ]; then just -f ../justfile jj::push-all; else jj git push; fi
 
 # Describe, sign, and push across the workspace using the meta jj::ship workflow.
+[positional-arguments]
 ship message="":
-    @if [ -f ../justfile ]; then just -f ../justfile jj::ship "{{message}}"; else git commit -a -m "{{message}}" && git push origin main; fi
+    #!/usr/bin/env bash
+    set -euo pipefail
+    msg="${1-}"
+    if [ -f ../justfile ]; then
+        exec just -f ../justfile jj::ship "$msg"
+    fi
+    ref=$(git symbolic-ref --quiet HEAD || true)
+    if [[ "$ref" != refs/heads/* ]]; then
+        echo "Refusing to ship from a detached HEAD. Create a branch first (e.g. git switch -c <branch>)." >&2
+        exit 1
+    fi
+    branch="${ref#refs/heads/}"
+    if [ "$branch" = "main" ]; then
+        echo "Refusing to push directly to main. Create a branch first (e.g. git switch -c <branch>)." >&2
+        exit 1
+    fi
+    if ! git diff --quiet || ! git diff --cached --quiet; then
+        if [ -z "$msg" ]; then
+            echo "Uncommitted changes present; pass a commit message: just ship \"<message>\"." >&2
+            exit 1
+        fi
+        git commit -a -m "$msg"
+    elif [ -n "$msg" ]; then
+        echo "No tracked or staged changes to commit; publishing existing commits on $branch." >&2
+    fi
+    git push -u origin "refs/heads/$branch"
+    if command -v gh >/dev/null 2>&1; then
+        pr_url=$(gh pr list --base main --head "$branch" --state open --json url --jq '.[0].url // empty')
+        if [ -n "$pr_url" ]; then
+            echo "Updated open PR: $pr_url"
+        else
+            gh pr create --base main --head "$branch" --fill
+        fi
+    else
+        echo "Pushed $branch to origin. Open a pull request against main."
+    fi
