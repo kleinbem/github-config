@@ -1,0 +1,5 @@
+# Generated lockfiles, reports, and collected traffic snapshots
+flake.lock
+governance-report.json
+DASHBOARD.md
+traffic_data/
