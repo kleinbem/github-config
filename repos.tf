@@ -186,6 +186,7 @@ locals {
       homepage_url        = "https://www.kleinbem.dev/blog/mesh-distill-plugin-orin-nano"
       required_signatures = false
       required_checks     = ["check"] # job in .github/workflows/ci.yml
+      fleet_lint          = false     # decoupled for Mesh-LLM transfer
       topics              = ["distillation", "dpo", "edge-ai", "gguf", "jetson", "lora", "mesh-llm", "mixture-of-agents", "nix-flakes", "rust"]
       extra_labels = {
         "python" = { color = "2b67c6", description = "Pull requests that update Python code" }
