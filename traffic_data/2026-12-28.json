@@ -1,0 +1,416 @@
+{
+  "kleinbem/mesh-dev-sec-plugin": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 0,
+    "unique_clones": 0
+  },
+  "kleinbem/mesh-distill-plugin": {
+    "views": 19,
+    "unique_views": 9,
+    "clones": 3145,
+    "unique_clones": 335
+  },
+  "kleinbem/mesh-llm-gpu": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 11,
+    "unique_clones": 1
+  },
+  "kleinbem/nix-config": {
+    "views": 17,
+    "unique_views": 15,
+    "clones": 21869,
+    "unique_clones": 1503
+  },
+  "kleinbem/nix-packages": {
+    "views": 16,
+    "unique_views": 10,
+    "clones": 2652,
+    "unique_clones": 448
+  },
+  "kleinbem/nix-omarchy": {
+    "views": 3,
+    "unique_views": 3,
+    "clones": 1022,
+    "unique_clones": 271
+  },
+  "kleinbem/nix-detour-fleet": {
+    "views": 7,
+    "unique_views": 5,
+    "clones": 838,
+    "unique_clones": 454
+  },
+  "kleinbem/nix-presets": {
+    "views": 2,
+    "unique_views": 2,
+    "clones": 2895,
+    "unique_clones": 393
+  },
+  "kleinbem/nix-hardware": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 367,
+    "unique_clones": 140
+  },
+  "kleinbem/nix-templates": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 271,
+    "unique_clones": 104
+  },
+  "kleinbem/nix-devshells": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 487,
+    "unique_clones": 158
+  },
+  "kleinbem/asr-to-tool-bench": {
+    "views": 1,
+    "unique_views": 1,
+    "clones": 42,
+    "unique_clones": 23
+  },
+  "kleinbem/layerstream-plugin": {
+    "views": 8,
+    "unique_views": 8,
+    "clones": 2638,
+    "unique_clones": 188
+  },
+  "kleinbem/kleinbem-secrets": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 32,
+    "unique_clones": 1
+  },
+  "kleinbem/mesh-dev-plugin": {
+    "views": 4,
+    "unique_views": 3,
+    "clones": 619,
+    "unique_clones": 135
+  },
+  "kleinbem/skills": {
+    "views": 13,
+    "unique_views": 7,
+    "clones": 870,
+    "unique_clones": 244
+  },
+  "kleinbem/nix": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 1338,
+    "unique_clones": 218
+  },
+  "kleinbem/openwrt-config": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 117,
+    "unique_clones": 44
+  },
+  "kleinbem/github-config": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 1288,
+    "unique_clones": 197
+  },
+  "kleinbem/kleinbem-site": {
+    "views": 7,
+    "unique_views": 7,
+    "clones": 853,
+    "unique_clones": 213
+  },
+  "kleinbem/kleinbem": {
+    "views": 1,
+    "unique_views": 1,
+    "clones": 1357,
+    "unique_clones": 149
+  },
+  "kleinbem/aur-packages": {
+    "views": 8,
+    "unique_views": 1,
+    "clones": 1047,
+    "unique_clones": 169
+  },
+  "kleinbem/mesh-llm-ci": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 253,
+    "unique_clones": 104
+  },
+  "kleinbem/nixpkgs-review-gha": {
+    "views": 2,
+    "unique_views": 2,
+    "clones": 198,
+    "unique_clones": 34
+  },
+  "kleinbem/hf-bench": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 167,
+    "unique_clones": 79
+  },
+  "kleinbem/web-config": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 3372,
+    "unique_clones": 1862
+  },
+  "kleinbem/meet-cue": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 95,
+    "unique_clones": 43
+  },
+  "kleinbem/openwrt-builder": {
+    "views": 7,
+    "unique_views": 6,
+    "clones": 151,
+    "unique_clones": 50
+  },
+  "kleinbem/chrome-open-in-app": {
+    "views": 1,
+    "unique_views": 1,
+    "clones": 192,
+    "unique_clones": 82
+  },
+  "kleinbem/actions": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 511,
+    "unique_clones": 82
+  },
+  "kleinbem/android-config": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 80,
+    "unique_clones": 51
+  },
+  "kleinbem/nix-toolbox": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 129,
+    "unique_clones": 64
+  },
+  "kleinbem/jj-toolbox": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 174,
+    "unique_clones": 78
+  },
+  "kleinbem/openwrt": {
+    "views": 5,
+    "unique_views": 5,
+    "clones": 56,
+    "unique_clones": 39
+  },
+  "kleinbem/coderabbit": {
+    "views": 1,
+    "unique_views": 1,
+    "clones": 74,
+    "unique_clones": 43
+  },
+  "kleinbem/nixpkgs": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 770,
+    "unique_clones": 68
+  },
+  "kleinbem/mesh-llm": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 1373,
+    "unique_clones": 164
+  },
+  "kleinbem/tauri": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 3,
+    "unique_clones": 3
+  },
+  "kleinbem/documents-plugin": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 1,
+    "unique_clones": 1
+  },
+  "kleinbem/blackboard-plugin": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 2,
+    "unique_clones": 2
+  },
+  "kleinbem/comin": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 4,
+    "unique_clones": 4
+  },
+  "kleinbem/skippy": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 86,
+    "unique_clones": 25
+  },
+  "kleinbem/buzz-app": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 39,
+    "unique_clones": 12
+  },
+  "kleinbem/capsules-plugin": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 33,
+    "unique_clones": 6
+  },
+  "kleinbem/mesh-packaging": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 3,
+    "unique_clones": 3
+  },
+  "kleinbem/Nix-App-Center": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 3,
+    "unique_clones": 3
+  },
+  "kleinbem/hype": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 2,
+    "unique_clones": 2
+  },
+  "kleinbem/Hyprland": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 3,
+    "unique_clones": 3
+  },
+  "kleinbem/omasnap": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 2,
+    "unique_clones": 2
+  },
+  "kleinbem/amp-acp": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 2,
+    "unique_clones": 2
+  },
+  "kleinbem/openai-endpoint-plugin": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 3,
+    "unique_clones": 3
+  },
+  "kleinbem/nixos-hardware": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 1,
+    "unique_clones": 1
+  },
+  "kleinbem/omarchy-pkgs": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 3,
+    "unique_clones": 3
+  },
+  "kleinbem/aquamarine": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 2,
+    "unique_clones": 2
+  },
+  "kleinbem/garage-ui": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 1,
+    "unique_clones": 1
+  },
+  "kleinbem/icamerasrc": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 2,
+    "unique_clones": 2
+  },
+  "kleinbem/ipu7-camera-hal": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 27,
+    "unique_clones": 3
+  },
+  "kleinbem/mesh-llm-python-sdk": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 2,
+    "unique_clones": 2
+  },
+  "kleinbem/hyprland-plugins": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 2,
+    "unique_clones": 2
+  },
+  "kleinbem/rfc39-record": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 4,
+    "unique_clones": 4
+  },
+  "kleinbem/llama.cpp": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 619,
+    "unique_clones": 15
+  },
+  "kleinbem/goose": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 6,
+    "unique_clones": 6
+  },
+  "kleinbem/swift-rs": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 25,
+    "unique_clones": 13
+  },
+  "kleinbem/alsa-ucm-conf": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 2,
+    "unique_clones": 2
+  },
+  "kleinbem/buzz": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 17,
+    "unique_clones": 11
+  },
+  "kleinbem/gimp3-mcp": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 1,
+    "unique_clones": 1
+  },
+  "kleinbem/u-boot": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 1,
+    "unique_clones": 1
+  },
+  "kleinbem/asdcontrol": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 2,
+    "unique_clones": 2
+  },
+  "kleinbem/spark_hwmon": {
+    "views": 0,
+    "unique_views": 0,
+    "clones": 1,
+    "unique_clones": 1
+  }
+}

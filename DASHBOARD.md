@@ -1,20 +1,20 @@
 # Governance Dashboard
 
-_Generated 2026-12-27 04:19 UTC — read-only report; enforcement lives in Terraform._
+_Generated 2026-12-28 19:31 UTC — read-only report; enforcement lives in Terraform._
 
 | Repo | Vis | Branches | Open issues | Stale | Workflows (✓/✗) | Community | AI |
 |---|---|--:|--:|--:|--|--:|--|
 | kleinbem-dev/.github | public | 1 | 0 | 0 | 0/0 | 0% | — |
-| kleinbem-dev/attic-ui | public | 2 | 0 | 0 | 3/0 | 0% | — |
+| kleinbem-dev/attic-ui | public | 1 | 0 | 0 | 4/0 | 0% | — |
 | kleinbem-dev/cadre | public | 2 | 0 | 0 | 4/0 | 0% | — |
 | kleinbem-dev/coderabbit | public | 1 | 0 | 0 | 3/0 | 0% | — |
-| kleinbem-dev/coderabbit-steward | public | 2 | 1 | 0 | 5/0 | 0% | — |
+| kleinbem-dev/coderabbit-steward | public | 2 | 0 | 0 | 5/0 | 0% | — |
 | kleinbem-dev/fleet-demo | public | 2 | 0 | 0 | 0/0 | 0% | — |
-| kleinbem-dev/foyer | public | 2 | 0 | 0 | 3/0 | 0% | — |
+| kleinbem-dev/foyer | public | 1 | 0 | 0 | 4/0 | 0% | — |
 | kleinbem-dev/nix-detour | public | 2 | 0 | 0 | 6/0 | 0% | Claude |
-| kleinbem-dev/nix-gantry | public | 2 | 1 | 0 | 5/0 | 25% | — |
+| kleinbem-dev/nix-gantry | public | 1 | 1 | 0 | 5/0 | 25% | — |
 | kleinbem-dev/nix-surveyor | public | 1 | 0 | 0 | 5/0 | 0% | — |
-| kleinbem-dev/revue | public | 1 | 2 | 0 | 5/0 | 0% | Claude |
+| kleinbem-dev/revue | public | 1 | 1 | 0 | 5/0 | 0% | Claude |
 | kleinbem/Hyprland | public | 39 | 0 | 30 | 2/0 | 50% | — |
 | kleinbem/Nix-App-Center | public | 16 | 0 | 0 | 1/0 | 50% | Claude |
 | kleinbem/actions | public | 1 | 0 | 0 | 7/0 | 0% | — |
@@ -23,10 +23,10 @@ _Generated 2026-12-27 04:19 UTC — read-only report; enforcement lives in Terra
 | kleinbem/android-config | public | 1 | 0 | 0 | 3/0 | 0% | — |
 | kleinbem/aquamarine | public | 21 | 0 | 11 | 2/0 | 0% | — |
 | kleinbem/asdcontrol | public | 2 | 0 | 0 | 0/0 | 0% | — |
-| kleinbem/asr-to-tool-bench | public | 0 | 0 | 0 | 0/0 | 0% | — |
-| kleinbem/aur-packages | public | 3 | 0 | 0 | 5/0 | 0% | — |
+| kleinbem/asr-to-tool-bench | public | 2 | 0 | 0 | 4/0 | 0% | — |
+| kleinbem/aur-packages | public | 3 | 1 | 0 | 6/0 | 0% | — |
 | kleinbem/blackboard-plugin | public | 6 | 0 | 1 | 0/0 | 0% | — |
-| kleinbem/buzz | public | 1102 | 0 | 197 | 0/0 | 75% | Claude |
+| kleinbem/buzz | public | 1102 | 0 | 214 | 0/0 | 75% | Claude |
 | kleinbem/buzz-app | public | 758 | 0 | 0 | 6/0 | 25% | — |
 | kleinbem/capsules-plugin | public | 31 | 0 | 0 | 3/2 | 50% | — |
 | kleinbem/chrome-open-in-app | public | 1 | 0 | 0 | 5/0 | 0% | — |
@@ -35,9 +35,9 @@ _Generated 2026-12-27 04:19 UTC — read-only report; enforcement lives in Terra
 | kleinbem/documents-plugin | public | 5 | 0 | 0 | 0/0 | 0% | — |
 | kleinbem/garage-ui | public | 2 | 0 | 0 | 2/0 | 25% | — |
 | kleinbem/gimp3-mcp | public | 3 | 0 | 0 | 2/0 | 0% | — |
-| kleinbem/github-config | public | 2 | 0 | 0 | 6/0 | 0% | — |
+| kleinbem/github-config | public | 1 | 0 | 0 | 6/0 | 0% | — |
 | kleinbem/goose | public | 2 | 0 | 0 | 6/0 | 75% | — |
-| kleinbem/hf-bench | public | 2 | 0 | 0 | 3/0 | 0% | — |
+| kleinbem/hf-bench | public | 1 | 0 | 0 | 3/0 | 0% | — |
 | kleinbem/hype | public | 14 | 0 | 0 | 1/0 | 0% | — |
 | kleinbem/hyprland-plugins | public | 9 | 0 | 7 | 1/0 | 0% | — |
 | kleinbem/icamerasrc | public | 5 | 0 | 2 | 1/0 | 25% | — |
@@ -45,36 +45,37 @@ _Generated 2026-12-27 04:19 UTC — read-only report; enforcement lives in Terra
 | kleinbem/jj-toolbox | public | 1 | 0 | 0 | 3/0 | 0% | — |
 | kleinbem/kleinbem | public | 2 | 3 | 0 | 9/0 | 0% | — |
 | kleinbem/kleinbem-secrets | private | 1 | 1 | 0 | 3/0 | 0% | — |
-| kleinbem/kleinbem-site | public | 1 | 1 | 0 | 5/0 | 0% | Claude |
+| kleinbem/kleinbem-site | public | 1 | 0 | 0 | 5/0 | 0% | Claude |
 | kleinbem/layerstream-plugin | public | 3 | 1 | 0 | 8/0 | 50% | — |
 | kleinbem/llama.cpp | public | 879 | 0 | 591 | 6/0 | 75% | Gemini |
 | kleinbem/meet-cue | public | 3 | 0 | 0 | 3/0 | 0% | — |
-| kleinbem/mesh-dev-plugin | public | 2 | 0 | 0 | 7/0 | 0% | — |
-| kleinbem/mesh-distill-plugin | public | 1 | 0 | 0 | 6/0 | 50% | — |
-| kleinbem/mesh-llm | public | 568 | 0 | 273 | 1/7 | 50% | — |
+| kleinbem/mesh-dev-plugin | public | 1 | 0 | 0 | 7/0 | 0% | — |
+| kleinbem/mesh-dev-sec-plugin | private | 1 | 0 | 0 | 0/0 | 0% | — |
+| kleinbem/mesh-distill-plugin | public | 1 | 1 | 0 | 6/0 | 50% | — |
+| kleinbem/mesh-llm | public | 568 | 0 | 277 | 1/7 | 50% | — |
 | kleinbem/mesh-llm-ci | public | 1 | 0 | 0 | 6/0 | 0% | — |
-| kleinbem/mesh-llm-gpu | private | 2 | 1 | 0 | 6/0 | 0% | — |
+| kleinbem/mesh-llm-gpu | private | 1 | 1 | 0 | 6/0 | 0% | — |
 | kleinbem/mesh-llm-python-sdk | public | 6 | 0 | 0 | 0/0 | 0% | — |
 | kleinbem/mesh-packaging | public | 17 | 0 | 3 | 6/1 | 0% | — |
-| kleinbem/nix | public | 2 | 0 | 0 | 6/0 | 25% | Antigravity |
-| kleinbem/nix-config | public | 10 | 10 | 0 | 18/0 | 0% | — |
-| kleinbem/nix-detour-fleet | public | 2 | 0 | 0 | 4/0 | 0% | — |
+| kleinbem/nix | public | 1 | 0 | 0 | 6/0 | 25% | Antigravity |
+| kleinbem/nix-config | public | 6 | 6 | 0 | 18/0 | 0% | — |
+| kleinbem/nix-detour-fleet | public | 4 | 0 | 0 | 4/0 | 0% | — |
 | kleinbem/nix-devshells | public | 1 | 0 | 0 | 7/0 | 0% | — |
 | kleinbem/nix-hardware | public | 2 | 1 | 0 | 5/0 | 0% | — |
 | kleinbem/nix-omarchy | public | 3 | 0 | 0 | 9/0 | 0% | — |
-| kleinbem/nix-packages | public | 2 | 4 | 0 | 25/0 | 0% | — |
-| kleinbem/nix-presets | public | 3 | 1 | 0 | 8/0 | 0% | — |
+| kleinbem/nix-packages | public | 4 | 4 | 0 | 25/0 | 0% | — |
+| kleinbem/nix-presets | public | 2 | 0 | 0 | 8/0 | 0% | — |
 | kleinbem/nix-templates | public | 1 | 0 | 0 | 5/0 | 0% | — |
 | kleinbem/nix-toolbox | public | 1 | 0 | 0 | 3/0 | 0% | — |
 | kleinbem/nixos-hardware | public | 2 | 0 | 0 | 1/0 | 50% | — |
-| kleinbem/nixpkgs | public | 333 | 0 | 154 | 17/0 | 25% | — |
+| kleinbem/nixpkgs | public | 333 | 0 | 161 | 17/0 | 25% | — |
 | kleinbem/nixpkgs-review-gha | public | 6 | 0 | 0 | 5/1 | 0% | — |
 | kleinbem/omarchy-pkgs | public | 470 | 0 | 9 | 5/0 | 0% | — |
 | kleinbem/omasnap | public | 21 | 0 | 0 | 1/0 | 0% | — |
 | kleinbem/openai-endpoint-plugin | public | 5 | 0 | 0 | 1/1 | 0% | — |
 | kleinbem/openwrt | public | 1 | 0 | 0 | 2/0 | 25% | Antigravity |
 | kleinbem/openwrt-builder | public | 1 | 0 | 0 | 4/0 | 0% | Antigravity |
-| kleinbem/openwrt-config | public | 4 | 0 | 0 | 3/0 | 0% | Antigravity |
+| kleinbem/openwrt-config | public | 2 | 0 | 0 | 3/0 | 0% | Antigravity |
 | kleinbem/rfc39-record | public | 2 | 0 | 0 | 1/0 | 0% | — |
 | kleinbem/skills | public | 1 | 0 | 0 | 4/0 | 0% | — |
 | kleinbem/skippy | public | 49 | 0 | 0 | 4/0 | 25% | — |
