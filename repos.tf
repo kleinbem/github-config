@@ -317,6 +317,12 @@ locals {
       required_checks = ["check"] # job in .github/workflows/ci.yml
       topics          = ["coderabbit", "rust", "svelte", "sveltekit", "nix-flakes", "github-app"]
     }
+    "envoi" = {
+      description     = "Human-in-the-loop writing and sign-off desk for AI-assisted upstream contributions"
+      homepage_url    = "https://www.kleinbem.dev"
+      required_checks = ["check"] # job in .github/workflows/ci.yml
+      topics          = ["rust", "svelte", "sveltekit", "nix-flakes", "ai-agents", "human-in-the-loop", "self-hosted"]
+    }
   }
 
   # External-facing org repos don't require signed PR commits so outside
