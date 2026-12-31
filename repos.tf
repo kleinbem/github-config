@@ -181,17 +181,6 @@ locals {
       fleet_lint          = false     # no fleet-lint workflow yet
       topics              = ["cuda", "edge-ai", "gguf", "jetson", "llama-cpp", "mesh-llm", "metal", "moe", "rust", "vulkan"]
     }
-    "mesh-distill-plugin" = {
-      description         = "Idle-GPU MoA distillation engine, deterministic SQLite/jq verifier, Go/No-Go promotion gate, and Mesh-LLM v3 trainer plugin"
-      homepage_url        = "https://www.kleinbem.dev/blog/mesh-distill-plugin-orin-nano"
-      required_signatures = false
-      required_checks     = ["check"] # job in .github/workflows/ci.yml
-      fleet_lint          = false     # decoupled for Mesh-LLM transfer
-      topics              = ["distillation", "dpo", "edge-ai", "gguf", "jetson", "lora", "mesh-llm", "mixture-of-agents", "nix-flakes", "rust"]
-      extra_labels = {
-        "python" = { color = "2b67c6", description = "Pull requests that update Python code" }
-      }
-    }
     "hf-bench" = {
       description         = "Edge & local LLM quantization, KL-divergence evaluation, and hardware power/throughput benchmarking for Hugging Face"
       homepage_url        = "https://huggingface.co/spaces/kleinbem/edge-llm-pareto"
